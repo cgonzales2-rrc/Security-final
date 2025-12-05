@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="styles.css" />
+		<title>Kpop Survey Form</title>
+	</head>
+    <body>
+		<form id="kpopSurveyForm" action="https://httpbin.org/post" method="POST">
+			<h1>What is your Kpop Preferences?</h1>
+
+            <label for="user-name">What is your Name?</label><br />
+            <input class="box" type="text" id="user-name" name="users-name" />
+            <span class="error" id="nameError"></span><br />
+
+            <label for="age">How Old are you?</label><br />
+            <input class="box" type="number" name="user-age" id="age">
+            <span class="error" id="ageError"></span><br />
+
+            <label for="start">When did you get into Kpop?</label><br />
+            <input class="box" type="date" id="start" name="kpop-start"/>
+            <span class="error" id="dateError"></span><br />
+
+            <label for="email">Your Email</label><br />
+            <input class="box" type="email" id="email" name="user-email">
+            <span class="error" id="emailError"></span><br />
+
+            <label for="fav-group">What is your favourite group?</label><br />
+            <input class="box" type="text" id="fav-group" name="favourite-group" />
+            <span class="error" id="groupError"></span><br />
+
+            <fieldset class="choice" id="checkbox-choice" >
+                <legend>Which type of Group do you follow?</legend>
+                <input type="checkbox" id="choice1" name="checkbox-choice" value="boy" />
+	            <label for="choice1">Boy Groups</label><br />
+	            <input type="checkbox" id="choice2" name="checkbox-choice" value="girl" />
+	            <label for="choice2">Girl Groups</label><br />
+                <input type="checkbox" id="choice3" name="checkbox-choice" value="mixed" />
+	            <label for="choice3">Mixed Groups</label><br />
+                <span class="error" id="checkboxError"></span>
+            </fieldset>
+
+            <fieldset class="choice" id="radio-choice">
+                <legend>What type of Groups do you like more?</legend>
+                <input type="radio" id="old" name="radio-choice" value="Older"/>
+                <label for="old">Older Groups</label><br />
+                <input type="radio" id="new" name="radio-choice" value="Newer"/>
+                <label for="new">Newer Groups</label><br />
+                <span class="error" id="radioError"></span>
+            </fieldset>
+
+            <fieldset id="music_type">
+                <legend>What is your favourite music genre?</legend>
+                <select class="box" name="music-type" id="dropdown-menu">
+                    <option value="default">Choose an Option</option>
+                    <option value="hip-hop">Hip-hop</option>
+                    <option value="pop">Pop</option>
+                    <option value="rock">Rock</option>
+                    <option value="r_and_b">R&B</option>
+                </select><br />
+                <span class="error" id="dropdownError"></span>
+            </fieldset>
+
+			<button type="submit">Submit</button>
+
+		</form>
+		<script src="script.js"></script>
+	</body>
+</html>
